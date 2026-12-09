@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="es-MX" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Estética &amp; Nail Studio | Estética y salón de belleza</title>
+  <meta name="description" content="Estética y salón de belleza. Diseño de uñas, colorimetría y cuidado facial pensado para tu rutina. Calle de Muestra #24, Col. Ruffo Figueroa, Chilpancingo, Gro.">
+  <meta name="theme-color" content="#FAF6F1">
+  <link rel="canonical" href="https://n1ckgz.github.io/demo-aura-estetica/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Aura Estética &amp; Nail Studio — Estética y salón de belleza">
+  <meta property="og:description" content="Diseño de uñas, colorimetría y cuidado facial pensado para tu rutina. Calle de Muestra #24, Col. Ruffo Figueroa, Chilpancingo, Gro.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://n1ckgz.github.io/demo-aura-estetica/">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="Aura Estética &amp; Nail Studio">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Aura Estética &amp; Nail Studio — Estética y salón de belleza">
+  <meta name="twitter:description" content="Diseño de uñas, colorimetría y cuidado facial pensado para tu rutina. Calle de Muestra #24, Col. Ruffo Figueroa, Chilpancingo, Gro.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            terracota: '#A65D57',
+            marfil: '#FAF6F1',
+            arena: '#F2EBE2',
+            tinta: '#1F1A17'
+          },
+          fontFamily: {
+            display: ['"Fraunces"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --color-primario: #A65D57;
+      --color-fondo: #FAF6F1;
+      --color-arena: #F2EBE2;
+      --color-texto: #1F1A17;
+    }
+    body {
+      background-color: var(--color-fondo);
+      color: var(--color-texto);
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    }
+    .font-editorial {
+      font-family: "Fraunces", Georgia, serif;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    .hero-glow {
+      background-image: radial-gradient(circle at 18% 20%, rgba(166, 93, 87, 0.14), transparent 52%),
+                        radial-gradient(circle at 88% 72%, rgba(166, 93, 87, 0.09), transparent 48%);
+    }
+    .reveal-block {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 420ms ease, transform 420ms ease;
+    }
+    .reveal-block.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-block {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-[#FAF6F1] text-[#1F1A17] antialiased min-h-screen flex flex-col overflow-x-hidden">
+
+  <!-- Banner demo discreto superior -->
+  <div id="demo-banner" class="bg-[#F2EBE2] border-b border-[#1F1A17]/10 px-4 py-2 text-xs">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+      <p id="demo-banner-text" class="text-[#1F1A17]/75 tracking-wide">Sitio de muestra · ¿Quieres una página así para tu negocio por $399?</p>
+      <a
+        id="demo-banner-cta"
+        href="https://wa.me/527561170294?text=Hola%2C%20vi%20el%20sitio%20de%20muestra%20de%20Aura%20Est%C3%A9tica%20%26%20Nail%20Studio%20y%20quiero%20una%20p%C3%A1gina%20as%C3%AD%20para%20mi%20negocio%20por%20%24399."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-[#A65D57] hover:text-[#1F1A17] underline underline-offset-4 font-semibold whitespace-nowrap transition"
+      >
+        Solicitar sitio por WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <!-- Navegación Boutique Spa Luminoso -->
+  <header class="sticky top-0 z-30 bg-[#FAF6F1]/95 backdrop-blur-sm border-b border-[#1F1A17]/12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-4">
+      <a href="#inicio" class="flex items-center gap-3 min-w-0">
+        <span class="w-9 h-9 rounded-xl bg-[#A65D57]/12 border border-[#A65D57]/25 flex items-center justify-center shrink-0 text-[#A65D57]">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M18.5 16.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2z"/>
+          </svg>
+        </span>
+        <span id="nav-nombre" class="font-editorial font-semibold text-base sm:text-lg tracking-tight text-[#1F1A17] truncate">Aura Estética &amp; Nail Studio</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-xs uppercase tracking-[0.14em] text-[#1F1A17]/70" aria-label="Navegación">
+        <a href="#carta" class="hover:text-[#A65D57] transition">Servicios</a>
+        <a href="#planificador" class="hover:text-[#A65D57] transition">Planificador</a>
+        <a href="#horarios" class="hover:text-[#A65D57] transition">Horarios y sede</a>
+        <a href="#qr" class="hover:text-[#A65D57] transition">QR</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero con profundidad visual y tarjeta resumen tipo arco -->
+    <section id="inicio" class="relative hero-glow border-b border-[#1F1A17]/12 overflow-hidden">
+      <!-- Detalles botánicos y destello line-art de fondo (~4% opacidad) -->
+      <svg class="pointer-events-none select-none absolute -right-10 -top-6 w-80 h-80 text-[#A65D57] opacity-[0.045]" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+        <path stroke-linecap="round" d="M35 165c52-20 98-66 118-118-52 20-98 66-118 118z"/>
+        <path stroke-linecap="round" d="M35 165L153 47M85 115c-6-20 4-40 24-46M115 85c20 6 40-4 46-24"/>
+      </svg>
+      <svg class="pointer-events-none select-none absolute left-4 bottom-2 w-40 h-40 text-[#A65D57] opacity-[0.04]" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M60 15l8 28 28 8-28 8-8 28-8-28-28-8 28-8 8-28z"/>
+      </svg>
+
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <!-- Badge editorial estilizado abierto/cerrado (cero semáforo circular) -->
+            <div id="status-indicator" class="inline-flex items-center gap-2.5 rounded-xl border border-[#A65D57]/25 bg-[#F2EBE2]/85 px-3.5 py-2 text-sm text-[#1F1A17]/90 shadow-sm" aria-live="polite">
+              <span id="status-icon-wrap" class="inline-flex items-center justify-center text-[#A65D57]" aria-hidden="true">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/>
+                </svg>
+              </span>
+              <span id="status-editorial-text" class="tabular-nums font-medium">Consultando horario…</span>
+            </div>
+
+            <h1 id="hero-nombre" class="font-editorial text-4xl sm:text-5xl lg:text-6xl font-medium tracking-tight text-[#1F1A17] leading-[1.08]">
+              Aura Estética &amp; Nail Studio
+            </h1>
+
+            <p id="hero-eslogan" class="text-lg sm:text-xl text-[#1F1A17]/75 max-w-2xl leading-relaxed">
+              Diseño de uñas, colorimetría y cuidado facial pensado para tu rutina.
+            </p>
+
+            <!-- Botones CTA táctiles -->
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a
+                href="#carta"
+                class="inline-flex items-center gap-2 rounded-xl bg-[#A65D57] hover:bg-[#8e4e49] text-[#FAF6F1] text-sm font-semibold px-5 py-3 shadow-sm transition active:scale-95"
+              >
+                <span>Ver tratamientos</span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/>
+                </svg>
+              </a>
+              <a
+                href="#planificador"
+                class="inline-flex items-center gap-2 rounded-xl border border-[#A65D57]/40 bg-[#FFFDF9] hover:border-[#A65D57] text-[#1F1A17] text-sm font-semibold px-5 py-3 transition active:scale-95"
+              >
+                <span>Planificar cita</span>
+              </a>
+              <a
+                href="https://wa.me/527561170294"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 rounded-xl border border-[#1F1A17]/15 bg-[#F2EBE2]/70 hover:bg-[#F2EBE2] text-[#1F1A17]/85 text-sm font-medium px-4 py-3 transition active:scale-95"
+              >
+                <span>WhatsApp directo</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Tarjeta resumen con encuadre tipo arco suave -->
+          <div class="lg:col-span-5">
+            <div class="rounded-t-[2.25rem] rounded-b-2xl border border-[#A65D57]/25 bg-[#FFFDF9] p-6 sm:p-7 shadow-sm space-y-5">
+              <div class="flex items-center justify-between gap-3 pb-4 border-b border-[#1F1A17]/10">
+                <div>
+                  <p class="text-[11px] uppercase tracking-[0.16em] text-[#A65D57] font-semibold">Ficha del estudio</p>
+                  <p class="font-editorial text-xl font-medium text-[#1F1A17] mt-0.5">Atención con cita</p>
+                </div>
+                <span class="w-10 h-10 rounded-xl bg-[#A65D57]/10 border border-[#A65D57]/25 flex items-center justify-center text-[#A65D57] shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.2-6-10a6 6 0 1112 0c0 4.8-6 10-6 10z"/>
+                    <circle cx="12" cy="11" r="2"/>
+                  </svg>
+                </span>
+              </div>
+
+              <div class="space-y-4 text-sm">
+                <div>
+                  <p class="text-[11px] uppercase tracking-[0.14em] text-[#1F1A17]/50">Dirección</p>
+                  <p id="hero-direccion" class="mt-1 text-[#1F1A17]/90 leading-snug">Calle de Muestra #24, Col. Ruffo Figueroa, Chilpancingo, Gro.</p>
+                  <a
+                    id="hero-maps-link"
+                    href="https://maps.google.com/?q=Col+Ruffo+Figueroa+Chilpancingo+Guerrero"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-block mt-1.5 text-xs font-semibold text-[#A65D57] hover:text-[#1F1A17] underline underline-offset-4 transition"
+                  >
+                    Abrir en Google Maps
+                  </a>
+                </div>
+
+                <div class="pt-3 border-t border-[#1F1A17]/10 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div>
+                    <p class="text-[11px] uppercase tracking-[0.14em] text-[#1F1A17]/50">Horario</p>
+                    <p class="mt-1 text-xs text-[#1F1A17]/85 tabular-nums">Lun a Sáb: 9:30 AM - 7:30 PM</p>
+                    <p class="text-xs text-[#1F1A17]/55">Domingo: Cerrado</p>
+                  </div>
+                  <div>
+                    <p class="text-[11px] uppercase tracking-[0.14em] text-[#1F1A17]/50">WhatsApp</p>
+                    <a
+                      href="https://wa.me/527561170294"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-block mt-1 tabular-nums font-medium text-[#1F1A17] hover:text-[#A65D57] transition"
+                    >
+                      756 117 0294
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Franja de ambiente del estudio (#F2EBE2) -->
+    <section aria-label="Ambiente del estudio" class="bg-[#F2EBE2] border-b border-[#1F1A17]/10 reveal-block is-visible">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-5 grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="flex items-center gap-3 rounded-xl bg-[#FAF6F1]/75 border border-[#1F1A17]/10 px-3.5 py-3">
+          <span class="w-9 h-9 rounded-lg bg-[#A65D57]/12 text-[#A65D57] flex items-center justify-center shrink-0">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 14V7a4 4 0 018 0v7M7 14h10v4a2 2 0 01-2 2H9a2 2 0 01-2-2v-4z"/>
+            </svg>
+          </span>
+          <div class="min-w-0">
+            <p class="text-[11px] uppercase tracking-[0.12em] text-[#1F1A17]/55">Especialidades</p>
+            <p class="text-xs font-semibold text-[#1F1A17] truncate">Uñas, Cabello, Cejas y Faciales</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 rounded-xl bg-[#FAF6F1]/75 border border-[#1F1A17]/10 px-3.5 py-3">
+          <span class="w-9 h-9 rounded-lg bg-[#A65D57]/12 text-[#A65D57] flex items-center justify-center shrink-0">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <circle cx="12" cy="12" r="8"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l2.5 2"/>
+            </svg>
+          </span>
+          <div class="min-w-0">
+            <p class="text-[11px] uppercase tracking-[0.12em] text-[#1F1A17]/55">Tiempos claros</p>
+            <p class="text-xs font-semibold text-[#1F1A17] tabular-nums truncate">Sesiones de 45 a 90 min</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 rounded-xl bg-[#FAF6F1]/75 border border-[#1F1A17]/10 px-3.5 py-3">
+          <span class="w-9 h-9 rounded-lg bg-[#A65D57]/12 text-[#A65D57] flex items-center justify-center shrink-0">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a8.5 8.5 0 01-12.3 7.6L4 21l1.4-4.7A8.5 8.5 0 1121 12z"/>
+            </svg>
+          </span>
+          <div class="min-w-0">
+            <p class="text-[11px] uppercase tracking-[0.12em] text-[#1F1A17]/55">Agenda directa</p>
+            <p class="text-xs font-semibold text-[#1F1A17] truncate">Citas por WhatsApp</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 rounded-xl bg-[#FAF6F1]/75 border border-[#1F1A17]/10 px-3.5 py-3">
+          <span class="w-9 h-9 rounded-lg bg-[#A65D57]/12 text-[#A65D57] flex items-center justify-center shrink-0">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.2-6-10a6 6 0 1112 0c0 4.8-6 10-6 10z"/>
+              <circle cx="12" cy="11" r="2"/>
+            </svg>
+          </span>
+          <div class="min-w-0">
+            <p class="text-[11px] uppercase tracking-[0.12em] text-[#1F1A17]/55">Ubicación</p>
+            <p class="text-xs font-semibold text-[#1F1A17] truncate">Col. Ruffo Figueroa</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo orgánico de servicios -->
+    <section id="carta" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.18em] text-[#A65D57] font-semibold">Carta de Servicios</p>
+          <h2 class="font-editorial text-2xl sm:text-3xl font-medium text-[#1F1A17] mt-1">Tratamientos, acabados y duraciones</h2>
+        </div>
+        <p id="catalog-count" class="text-xs text-[#1F1A17]/60 tabular-nums">7 servicios</p>
+      </div>
+
+      <!-- Pestañas de categoría tipo chips interactivos -->
+      <div id="category-tabs" class="flex items-center gap-2.5 overflow-x-auto pb-2" role="tablist" aria-label="Categorías de servicios">
+        <button type="button" data-category="Todos" class="inline-flex items-center gap-2 rounded-xl px-4 py-2 text-xs font-semibold border border-[#A65D57] bg-[#A65D57] text-[#FAF6F1] whitespace-nowrap cursor-pointer transition active:scale-95">Todos</button>
+        <button type="button" data-category="Uñas" class="inline-flex items-center gap-2 rounded-xl px-4 py-2 text-xs font-medium border border-[#1F1A17]/15 bg-[#FFFDF9] text-[#1F1A17]/75 whitespace-nowrap cursor-pointer transition active:scale-95">Uñas</button>
+        <button type="button" data-category="Cabello" class="inline-flex items-center gap-2 rounded-xl px-4 py-2 text-xs font-medium border border-[#1F1A17]/15 bg-[#FFFDF9] text-[#1F1A17]/75 whitespace-nowrap cursor-pointer transition active:scale-95">Cabello</button>
+        <button type="button" data-category="Cejas y Pestañas" class="inline-flex items-center gap-2 rounded-xl px-4 py-2 text-xs font-medium border border-[#1F1A17]/15 bg-[#FFFDF9] text-[#1F1A17]/75 whitespace-nowrap cursor-pointer transition active:scale-95">Cejas y Pestañas</button>
+        <button type="button" data-category="Faciales" class="inline-flex items-center gap-2 rounded-xl px-4 py-2 text-xs font-medium border border-[#1F1A17]/15 bg-[#FFFDF9] text-[#1F1A17]/75 whitespace-nowrap cursor-pointer transition active:scale-95">Faciales</button>
+      </div>
+
+      <!-- Retícula responsiva de tarjetas con medallones SVG -->
+      <div id="menu-sections" class="mt-7 space-y-10"></div>
+    </section>
+
+    <!-- Planificador de Sesión & Cita (#F2EBE2 con bloque destacado) -->
+    <section id="planificador" class="bg-[#F2EBE2] border-y border-[#1F1A17]/12 reveal-block is-visible">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-4 border-b border-[#1F1A17]/12">
+          <div>
+            <p class="text-[11px] uppercase tracking-[0.18em] text-[#A65D57] font-semibold">Planificador de Sesión &amp; Cita</p>
+            <h2 class="font-editorial text-2xl sm:text-3xl font-medium text-[#1F1A17] mt-1">Organiza tu tiempo en el estudio</h2>
+          </div>
+          <p class="text-xs text-[#1F1A17]/65 tabular-nums">Lun a Sáb · 09:30 a 19:30 (Domingo cerrado)</p>
+        </div>
+
+        <div class="rounded-2xl border border-[#A65D57]/35 bg-[#FFFDF9] p-5 sm:p-7 shadow-sm space-y-6">
+          <!-- Barra visual del tiempo total estimado en minutos reales -->
+          <div class="space-y-3 pb-5 border-b border-[#1F1A17]/10">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+              <div>
+                <p class="text-[11px] uppercase tracking-[0.14em] text-[#1F1A17]/55">Tiempo total estimado de sesión</p>
+                <p id="planner-duration-total" class="font-editorial text-3xl sm:text-4xl font-semibold text-[#A65D57] tabular-nums mt-0.5">0 min</p>
+              </div>
+              <p id="planner-duration-detail" class="text-xs text-[#1F1A17]/70 leading-relaxed max-w-md">
+                Agrega servicios de la carta para sumar sus minutos reales.
+              </p>
+            </div>
+
+            <div class="space-y-1.5">
+              <div id="planner-duration-bar" class="w-full h-3 rounded-lg bg-[#1F1A17]/10 overflow-hidden" role="progressbar" aria-valuemin="0" aria-valuemax="180" aria-valuenow="0" aria-label="Barra visual de duración de sesión">
+                <div id="planner-duration-fill" class="h-full bg-[#A65D57] transition-all duration-300" style="width: 0%"></div>
+              </div>
+              <div class="flex items-center justify-between text-[11px] text-[#1F1A17]/50 tabular-nums">
+                <span>0 min</span>
+                <span>60 min</span>
+                <span>120 min</span>
+                <span>180+ min</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <!-- Día de la semana (Domingo bloqueado) -->
+            <div class="rounded-xl border border-[#1F1A17]/12 bg-[#FAF6F1] p-4 sm:p-5 space-y-2.5">
+              <label for="planner-day" class="block text-[11px] uppercase tracking-[0.14em] text-[#1F1A17]/55 font-semibold">Día preferido</label>
+              <select
+                id="planner-day"
+                class="w-full rounded-lg bg-white border border-[#1F1A17]/20 focus:border-[#A65D57] focus:outline-none px-3.5 py-2.5 text-sm text-[#1F1A17]"
+              >
+                <option value="Lunes">Lunes</option>
+                <option value="Martes">Martes</option>
+                <option value="Miércoles">Miércoles</option>
+                <option value="Jueves">Jueves</option>
+                <option value="Viernes">Viernes</option>
+                <option value="Sábado">Sábado</option>
+                <option value="Domingo" disabled>Domingo (Cerrado)</option>
+              </select>
+              <p class="text-[11px] text-[#1F1A17]/60">Domingo permanece cerrado sin disponibilidad de agenda.</p>
+            </div>
+
+            <!-- Horario preferido dentro de 09:30 - 19:30 -->
+            <div class="rounded-xl border border-[#1F1A17]/12 bg-[#FAF6F1] p-4 sm:p-5 space-y-2.5">
+              <label for="planner-time" class="block text-[11px] uppercase tracking-[0.14em] text-[#1F1A17]/55 font-semibold">Horario preferido (09:30 – 19:30)</label>
+              <select
+                id="planner-time"
+                class="w-full rounded-lg bg-white border border-[#1F1A17]/20 focus:border-[#A65D57] focus:outline-none px-3.5 py-2.5 text-sm text-[#1F1A17] tabular-nums"
+              >
+                <option value="09:30">09:30 hrs</option>
+                <option value="10:00">10:00 hrs</option>
+                <option value="10:30">10:30 hrs</option>
+                <option value="11:00">11:00 hrs</option>
+                <option value="11:30">11:30 hrs</option>
+                <option value="12:00">12:00 hrs</option>
+                <option value="12:30">12:30 hrs</option>
+                <option value="13:00">13:00 hrs</option>
+                <option value="13:30">13:30 hrs</option>
+                <option value="14:00">14:00 hrs</option>
+                <option value="14:30">14:30 hrs</option>
+                <option value="15:00">15:00 hrs</option>
+                <option value="15:30">15:30 hrs</option>
+                <option value="16:00">16:00 hrs</option>
+                <option value="16:30">16:30 hrs</option>
+                <option value="17:00">17:00 hrs</option>
+                <option value="17:30">17:30 hrs</option>
+                <option value="18:00">18:00 hrs</option>
+                <option value="18:30">18:30 hrs</option>
+                <option value="19:00">19:00 hrs</option>
+                <option value="19:30">19:30 hrs</option>
+              </select>
+              <p id="planner-summary-line" class="text-xs text-[#A65D57] font-semibold tabular-nums">
+                Selección: Lunes · 11:00 hrs
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horarios, Ubicación y QR (#FAF6F1) -->
+    <section id="horarios" class="reveal-block is-visible">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 grid grid-cols-1 md:grid-cols-12 gap-6 items-stretch">
+        <div class="md:col-span-4 rounded-2xl border border-[#1F1A17]/12 bg-[#FFFDF9] p-6 space-y-3">
+          <p class="text-[11px] uppercase tracking-[0.16em] text-[#A65D57] font-semibold">Horarios</p>
+          <ul id="hours-list" class="space-y-2 text-sm text-[#1F1A17]/85 tabular-nums">
+            <li>Lun a Sáb: 9:30 AM - 7:30 PM</li>
+            <li class="text-[#1F1A17]/55">Domingo: Cerrado</li>
+          </ul>
+          <p id="mexico-clock" class="text-xs text-[#1F1A17]/55 tabular-nums pt-2 border-t border-[#1F1A17]/10">Hora en America/Mexico_City: calculando…</p>
+        </div>
+
+        <div class="md:col-span-4 rounded-2xl border border-[#1F1A17]/12 bg-[#FFFDF9] p-6 space-y-3">
+          <p class="text-[11px] uppercase tracking-[0.16em] text-[#A65D57] font-semibold">Dirección y contacto</p>
+          <p id="location-address" class="text-sm text-[#1F1A17]/85 leading-relaxed">
+            Calle de Muestra #24, Col. Ruffo Figueroa, Chilpancingo, Gro.
+          </p>
+          <div class="flex flex-col gap-2 text-xs pt-1">
+            <a
+              id="location-maps-link"
+              href="https://maps.google.com/?q=Col+Ruffo+Figueroa+Chilpancingo+Guerrero"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-[#A65D57] hover:text-[#1F1A17] font-semibold underline underline-offset-4 w-fit transition"
+            >
+              Ver en Google Maps
+            </a>
+            <a
+              href="https://wa.me/527561170294"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-[#1F1A17]/80 hover:text-[#A65D57] tabular-nums w-fit transition"
+            >
+              WhatsApp: 756 117 0294
+            </a>
+          </div>
+        </div>
+
+        <div id="qr" class="md:col-span-4 rounded-2xl border border-[#1F1A17]/12 bg-[#FFFDF9] p-6 flex items-center gap-4">
+          <div class="rounded-xl bg-white border border-[#1F1A17]/15 p-2 shrink-0">
+            <img
+              src="./qr.svg"
+              alt="Código QR de Aura Estética &amp; Nail Studio"
+              class="w-24 h-24 block"
+            >
+          </div>
+          <div class="space-y-2 min-w-0">
+            <p class="text-[11px] uppercase tracking-[0.16em] text-[#A65D57] font-semibold">Carta en QR</p>
+            <p id="qr-url-label" class="text-[11px] text-[#1F1A17]/60 break-all">https://n1ckgz.github.io/demo-aura-estetica/</p>
+            <a
+              href="./qr.svg"
+              download="qr.svg"
+              class="inline-flex items-center gap-1.5 rounded-lg border border-[#1F1A17]/20 hover:border-[#A65D57] px-3 py-1.5 text-xs font-semibold text-[#1F1A17] hover:text-[#A65D57] transition active:scale-95"
+            >
+              Descargar QR (SVG)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-[#1F1A17]/10 bg-[#F2EBE2]/60 py-6 px-4 sm:px-6 text-xs text-[#1F1A17]/60">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
+      <p id="footer-nombre" class="font-editorial text-sm text-[#1F1A17]/85">Aura Estética &amp; Nail Studio</p>
+      <p id="footer-direccion">Calle de Muestra #24, Col. Ruffo Figueroa, Chilpancingo, Gro.</p>
+    </div>
+  </footer>
+
+  <!-- Barra flotante inferior (oculta cuando hay 0 ítems) -->
+  <div id="floating-cart-bar" class="fixed bottom-4 inset-x-4 z-40 hidden transition-all duration-200">
+    <div class="max-w-xl mx-auto rounded-2xl bg-[#1F1A17] text-[#FAF6F1] border border-[#A65D57]/60 px-4 sm:px-5 py-3.5 shadow-xl flex items-center justify-between gap-4">
+      <div class="min-w-0">
+        <p id="floating-cart-count" class="text-xs text-[#FAF6F1]/75 tabular-nums">0 servicios · 0 min</p>
+        <p id="floating-cart-total" class="font-editorial text-lg font-medium text-[#FAF6F1] tabular-nums">$0 MXN</p>
+      </div>
+      <button
+        type="button"
+        id="open-drawer-btn"
+        class="rounded-xl bg-[#A65D57] hover:bg-[#8e4e49] text-[#FAF6F1] font-semibold text-sm px-5 py-2.5 transition active:scale-95 cursor-pointer whitespace-nowrap"
+      >
+        Revisar cita
+      </button>
+    </div>
+  </div>
+
+  <!-- Drawer lateral deslizable (slide-over) -->
+  <div id="cart-drawer-root" class="fixed inset-0 z-50 hidden" aria-hidden="true">
+    <div id="cart-backdrop" class="fixed inset-0 bg-[#1F1A17]/45 backdrop-blur-sm transition-opacity"></div>
+
+    <aside
+      id="cart-drawer-panel"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="drawer-title"
+      class="fixed inset-y-0 right-0 w-full max-w-md bg-[#FAF6F1] text-[#1F1A17] border-l border-[#1F1A17]/15 shadow-2xl flex flex-col transform translate-x-full transition-transform duration-200"
+    >
+      <div class="px-6 py-5 border-b border-[#1F1A17]/12 flex items-center justify-between gap-4">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.16em] text-[#A65D57] font-semibold">Resumen de sesión</p>
+          <h2 id="drawer-title" class="font-editorial text-2xl font-medium text-[#1F1A17]">Tu cita</h2>
+        </div>
+        <button
+          type="button"
+          id="close-drawer-btn"
+          aria-label="Cerrar panel de cita"
+          class="rounded-lg text-xs uppercase tracking-wider text-[#1F1A17]/75 hover:text-[#1F1A17] px-3 py-1.5 border border-[#1F1A17]/20 hover:border-[#A65D57] transition active:scale-95 cursor-pointer"
+        >
+          Cerrar
+        </button>
+      </div>
+
+      <div id="drawer-items" class="flex-1 overflow-y-auto px-6 py-4 divide-y divide-[#1F1A17]/10"></div>
+
+      <div class="px-6 py-5 border-t border-[#1F1A17]/12 bg-[#F2EBE2] space-y-4">
+        <div class="grid grid-cols-2 gap-3 text-xs border-b border-[#1F1A17]/10 pb-3">
+          <div>
+            <span class="block text-[#1F1A17]/55">Duración estimada</span>
+            <strong id="drawer-duration" class="text-sm text-[#1F1A17] tabular-nums">0 min</strong>
+          </div>
+          <div>
+            <span class="block text-[#1F1A17]/55">Día y hora sugerida</span>
+            <strong id="drawer-schedule" class="text-sm text-[#A65D57] tabular-nums">Lunes · 11:00</strong>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between">
+          <button type="button" id="clear-cart-btn" class="text-xs text-[#1F1A17]/65 hover:text-[#A65D57] underline underline-offset-4 cursor-pointer transition">Vaciar selección</button>
+          <div class="text-right">
+            <span class="block text-[11px] uppercase tracking-[0.14em] text-[#1F1A17]/55">Total</span>
+            <span id="drawer-total" class="font-editorial text-2xl font-medium text-[#1F1A17] tabular-nums">$0 MXN</span>
+          </div>
+        </div>
+
+        <div>
+          <label for="order-notes" class="block text-xs text-[#1F1A17]/75 mb-1.5">Notas para tu cita (opcional)</label>
+          <input
+            id="order-notes"
+            type="text"
+            maxlength="140"
+            placeholder="Comentarios adicionales si lo deseas"
+            class="w-full rounded-lg bg-white border border-[#1F1A17]/20 focus:border-[#A65D57] focus:outline-none px-3 py-2 text-sm text-[#1F1A17] placeholder-[#1F1A17]/40"
+          >
+        </div>
+
+        <a
+          id="whatsapp-order-btn"
+          href="https://wa.me/527561170294"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full inline-flex items-center justify-center rounded-xl bg-[#A65D57] hover:bg-[#8e4e49] text-[#FAF6F1] font-semibold text-sm py-3.5 px-5 transition active:scale-95 shadow-sm"
+        >
+          Agendar cita por WhatsApp
+        </a>
+      </div>
+    </aside>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

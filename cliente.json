@@ -1,0 +1,88 @@
+{
+  "slug": "demo-aura-estetica",
+  "modo_demo": true,
+  "banner_demo": "Sitio de muestra · ¿Quieres una página así para tu negocio por $399?",
+  "url_publica": "https://n1ckgz.github.io/demo-aura-estetica/",
+  "nombre": "Aura Estética & Nail Studio",
+  "giro": "Estética y salón de belleza",
+  "eslogan": "Diseño de uñas, colorimetría y cuidado facial pensado para tu rutina.",
+  "whatsapp_10_digitos": "7561170294",
+  "direccion": "Calle de Muestra #24, Col. Ruffo Figueroa, Chilpancingo, Gro.",
+  "google_maps_url": "https://maps.google.com/?q=Col+Ruffo+Figueroa+Chilpancingo+Guerrero",
+  "zona_horaria": "America/Mexico_City",
+  "horarios": [
+    {
+      "dias": [1, 2, 3, 4, 5, 6],
+      "apertura": "09:30",
+      "cierre": "19:30",
+      "texto": "Lun a Sáb: 9:30 AM - 7:30 PM"
+    },
+    {
+      "dias": [0],
+      "apertura": null,
+      "cierre": null,
+      "texto": "Domingo: Cerrado"
+    }
+  ],
+  "estilo": {
+    "tema": "editorial-marfil-salvia",
+    "primario": "#A65D57",
+    "fondo": "#FAF6F1",
+    "texto": "#1F1A17"
+  },
+  "funciones": {
+    "carrito_whatsapp": true,
+    "texto_boton_pedido": "Agendar cita por WhatsApp"
+  },
+  "catalogo": [
+    {
+      "categoria": "Uñas",
+      "nombre": "Gelish en Manos (1 tono o francés)",
+      "descripcion": "Limpieza de cutícula, limado y esmaltado en gel de larga duración. Duración aprox. 50 min.",
+      "precio": 180,
+      "imagen": null
+    },
+    {
+      "categoria": "Uñas",
+      "nombre": "Uñas Acrílicas Esculturales (Set #2)",
+      "descripcion": "Elige estilo: Natural, Francés o Efecto aura. Duración aprox. 90 min.",
+      "precio": 380,
+      "imagen": null
+    },
+    {
+      "categoria": "Cabello",
+      "nombre": "Corte, Lavado y Brushing",
+      "descripcion": "Asesoría de forma según tu rostro, lavado hidratante y estilizado. Duración aprox. 60 min.",
+      "precio": 260,
+      "imagen": null
+    },
+    {
+      "categoria": "Cabello",
+      "nombre": "Hidratación Profunda + Sellado",
+      "descripcion": "Tratamiento reparador para cabello seco o procesado con secado incluido. Duración aprox. 45 min.",
+      "precio": 320,
+      "imagen": null
+    },
+    {
+      "categoria": "Cejas y Pestañas",
+      "nombre": "Laminado de Cejas + Diseño",
+      "descripcion": "Peinado, fijación y perfilado natural con cera suave. Duración aprox. 45 min.",
+      "precio": 250,
+      "imagen": null
+    },
+    {
+      "categoria": "Cejas y Pestañas",
+      "nombre": "Lifting de Pestañas con Tinte",
+      "descripcion": "Curvado natural desde la raíz sin extensiones. Duración aprox. 60 min.",
+      "precio": 290,
+      "imagen": null
+    },
+    {
+      "categoria": "Faciales",
+      "nombre": "Limpieza Facial Profunda",
+      "descripcion": "Vapor, extracción delicada, mascarilla calmante y protección solar. Duración aprox. 60 min.",
+      "precio": 420,
+      "imagen": null
+    }
+  ]
+}
